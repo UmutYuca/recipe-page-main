@@ -1,0 +1,165 @@
+*, 
+*::before, 
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --white: #ffffff;
+    --stone-100: #f3e6d8;
+    --stone-150: #e4ded8;
+    --stone-600: #5f574e;
+    --stone-900: #302d2c;
+    --brown-800: #854632;
+    --rose-800: #7b284f;
+    --rose-50: #fff5fa;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-color: var(--stone-100);
+    font-family: "Outfit", sans-serif;
+    color: var(--stone-600);
+    line-height: 1.5
+}
+
+.recipe-card {
+    background-color: var(--white);
+}
+
+.recipe-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.recipe-content { 
+    padding: 2rem;
+}
+
+.recipe-content ul, 
+.recipe-content ol {
+    padding-left: 1.5rem;
+}
+
+.recipe-content li {
+    padding-left: 1rem;
+}
+
+h1, h2 {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    color: var(--stone-900);
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+h2 { 
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--brown-800);
+}
+
+.preparation-time-sect {
+    padding: 1.5rem;
+    background-color: var(--rose-50);
+    margin-bottom: 1.5rem;
+    border-radius: 0.75rem;
+}
+
+.preparation-time-sect h2 {
+    font-size: 1.25rem;
+    color: var(--rose-800);
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+}
+
+.preparation-time-sect ul {
+    line-height: 1.75;
+}
+
+.preparation-time-sect li::marker {
+    color: var(--rose-800);
+    font-size: 0.75em;
+}
+
+.ingredients-sect li::marker {
+    color: var(--brown-800);
+    font-size: 0.75em;
+}
+
+.ingredients-sect ul {
+    line-height: 1.75;
+}
+
+hr {
+    margin: 2rem 0;
+    border: 0;
+    border-top: 1px solid var(--stone-150);
+}
+
+.instructions-sect ol li:not(:last-child) {
+    margin-bottom: 0.5rem;
+}
+
+.instructions-sect li::marker {
+    color: var(--brown-800);
+    font-weight: 700;
+}
+
+.nutrition-sect table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutrition-sect th, 
+.nutrition-sect td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid var(--stone-150);
+}
+
+.nutrition-sect tr:last-child > * {
+    border-bottom: 0;
+}
+
+.nutrition-sect th {
+    width: 50%;
+    padding-left: 2rem;
+    font-weight: 400;
+}
+
+.nutrition-sect td {
+    color: var(--brown-800);
+    font-weight: 700;
+}
+
+@media (min-width: 48em) {
+    .recipe-card {
+        width: calc(100% - 3rem);
+        max-width: 46rem;
+        padding: 2.5rem;
+        border-radius: 1.5rem;
+        margin: 3rem auto;
+    }
+    h1 { 
+        font-size: 2.5rem;
+    }
+    .recipe-content {
+        padding: 2rem 0 0;
+    }
+    .recipe-image {
+        border-radius: 0.75rem;
+    }
+}
