@@ -30,7 +30,7 @@ Users should be able to:
 
 ### Screenshot
 
-[Recipe Page](./screenshot.jpg)
+![Recipe Page](./screenshot.jpg)
 
 ### Links
 
